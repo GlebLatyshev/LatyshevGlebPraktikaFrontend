@@ -1,0 +1,195 @@
+
+.errorContent {
+  background-color: white;
+  border-radius: 20px;
+  padding: 60px 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+
+.imgError {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.i4 img {
+  width: 180px;
+  height: 245px;
+  object-fit: contain;
+}
+
+.i0 {
+  padding: 0px 8px;
+}
+
+.i0 img {
+  width: 300px;
+  height: 270px;
+  object-fit: contain;
+}
+
+
+.titleError {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.errorTitle {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 70.4px;
+  text-align: center;
+  color: #282828;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.errorDescription {
+  color: rgba(139, 139, 139, 1);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  text-align: center;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Button Section */
+.btnError {
+  margin-top: 16px;
+}
+
+.homeButton {
+  width: 209px;
+  height: 58px;
+  padding: 16px 56px;
+  border-radius: 5px;
+  background-color: rgba(51, 153, 51, 1);
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.homeButton:hover {
+  background-color: #2a7c2a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(51, 153, 51, 0.3);
+}
+
+/* Contact Section - Стили только для контейнера */
+.contactSection {
+  margin-top: 60px;
+  padding-top: 40px;
+  width: 100%;
+}
+
+/* Обертка для изоляции стилей ContactInfo */
+.contactWrapper {
+  isolation: isolate; /* Изолирует стили внутри контейнера */
+  all: initial; /* Сбрасывает все унаследованные стили */
+  display: block;
+  width: 100%;
+}
+
+/* Важно: не стилизуем внутренние элементы ContactInfo */
+.contactWrapper > * {
+  all: revert; /* Возвращает стандартные стили браузера */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .notFoundPage {
+    padding: 30px 0;
+  }
+  
+  .errorContent {
+    padding: 40px 20px;
+    border-radius: 15px;
+  }
+  
+  .i4 img {
+    width: 120px;
+    height: 163px;
+  }
+  
+  .i0 img {
+    width: 200px;
+    height: 180px;
+  }
+  
+  .errorTitle {
+    font-size: 48px;
+    line-height: 52.8px;
+  }
+  
+  .errorDescription {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  
+  .homeButton {
+    width: 180px;
+    height: 50px;
+    padding: 14px 40px;
+    font-size: 18px;
+  }
+  
+  .contactSection {
+    margin-top: 40px;
+    padding-top: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .imgError {
+    flex-direction: column;
+  }
+  
+  .i4, .i0 {
+    padding: 5px 0;
+  }
+  
+  .i4 img {
+    width: 90px;
+    height: 122px;
+  }
+  
+  .i0 img {
+    width: 150px;
+    height: 135px;
+  }
+  
+  .errorTitle {
+    font-size: 36px;
+    line-height: 40px;
+  }
+  
+  .errorDescription {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  
+  .homeButton {
+    width: 160px;
+    height: 48px;
+    padding: 12px 30px;
+    font-size: 16px;
+  }
+  
+  .contactSection {
+    margin-top: 30px;
+    padding-top: 20px;
+  }
+}

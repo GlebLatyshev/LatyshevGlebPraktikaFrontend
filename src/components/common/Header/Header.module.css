@@ -1,0 +1,251 @@
+/* Header.module.css */
+
+/* Основной хедер */
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 30px 0;
+  border-bottom: 1px solid #DDDDDD;
+}
+
+/* Контейнер хедера */
+.container {
+  width: 95%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Контент хедера (аналог header_cont) */
+.headerContent {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* Навигация (центр) */
+.navigation {
+  display: flex;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 32px;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink {
+  font-family: Montserrat;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 20px;
+  color: #282828;
+  transition: color 0.2s ease;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.navLink:hover {
+  color: #282828;
+}
+
+.navLink.active {
+  color: #282828;
+}
+
+
+/* Иконки слева и справа */
+.leftIcon, .rightIcon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leftIcon {
+  width: 70px;
+  height: 70px;
+}
+
+.rightIcon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.rightIcon a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rightIcon svg {
+  width: 48px;
+  height: 48px;
+}
+
+/* CartCount - если понадобится счетчик корзины */
+.cartCount {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 26px;
+  height: 26px;
+  background-color: #339933;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Мобильное меню */
+.mobileMenuToggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1001;
+}
+
+.menuIcon {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background-color: #282828;
+  position: relative;
+  transition: background-color 0.2s ease;
+}
+
+.menuIcon::before,
+.menuIcon::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 2px;
+  background-color: #282828;
+  left: 0;
+  transition: transform 0.2s ease;
+}
+
+.menuIcon::before {
+  top: -8px;
+}
+
+.menuIcon::after {
+  bottom: -8px;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .navList {
+    gap: 24px;
+  }
+  
+  .navLink {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 0;
+  }
+  
+  .mobileMenuToggle {
+    display: block;
+    position: fixed;
+    top: 25px;
+    left: 20px;
+  }
+  
+  .navigation {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    z-index: 1000;
+    transition: left 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .navigation.mobileMenuOpen {
+    left: 0;
+  }
+  
+  .navList {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .navLink {
+    font-size: 24px;
+  }
+  
+  .dropdownMenu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    border: none;
+    box-shadow: none;
+    margin-top: 10px;
+    background-color: transparent;
+  }
+  
+  .dropdownItem {
+    font-size: 18px;
+    padding: 8px 0;
+    text-align: center;
+  }
+  
+  .leftIcon, .rightIcon {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .rightIcon svg {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+  }
+  
+  .navLink {
+    font-size: 20px;
+  }
+  
+  .dropdownItem {
+    font-size: 16px;
+  }
+}

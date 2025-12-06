@@ -1,0 +1,134 @@
+.productCardHome {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.productCardHome:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.productCardImage {
+  width: 100%;
+  height: 250px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.productCardImage img {
+  height: 101%;
+  object-fit: cover;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+
+
+.productCardInfo {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.productCardTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #282828;
+  margin-bottom: 15px;
+  line-height: 1.4;
+  height: 50px;
+  overflow: hidden;
+  flex-grow: 1;
+}
+
+.productCardPrice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.currentPrice {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.oldPrice {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* Кнопка "Add to cart" поверх изображения, ниже центра */
+.productCardButton {
+  position: absolute;
+  top: 88%; /* Изменено с 50% на 65% - кнопка ниже центра */
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  width: 80%;
+  padding: 14px;
+  background-color: #339933;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Кнопка видима при наведении на карточку */
+.productCardButton.visible {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Ховер на кнопку - серая */
+.productCardButton.visible:hover:not(.added) {
+  background-color: #282828;
+}
+
+/* Состояние после клика - белая с зеленым текстом */
+.productCardButton.added {
+  background-color: rgb(255, 255, 255, 0.5);
+  color: #000000;
+  border: 2px solid #000000;
+}
+
+/* Ховер на кнопку в состоянии "Added" */
+.productCardButton.added:hover {
+  background-color: rgb(255, 255, 255, 0.5)
+}
+
+.discountBadgeHome {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #339933;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  z-index: 3;
+}

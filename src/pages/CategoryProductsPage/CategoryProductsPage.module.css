@@ -1,0 +1,278 @@
+.categoryPage {
+  width: 100%;
+}
+
+.container {
+  padding: 100px 30px;
+}
+
+/* Хлебные крошки */
+.breadcrumbs {
+  margin-bottom: 20px;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.breadcrumbLink {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.breadcrumbLink:hover {
+  color: #339933;
+}
+
+.breadcrumbSeparator {
+  color: #999;
+  margin: 0 5px;
+}
+
+.breadcrumbCurrent {
+  color: #333;
+  font-weight: 500;
+}
+
+.productsSection {
+  flex: 1;
+}
+
+.pageTitle {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  margin-bottom: 40px;
+}
+
+.loading {
+  font-size: 18px;
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.noProducts {
+  padding: 60px 30px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #339933;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  font-size: 14px;
+}
+
+.backLink:hover {
+  background-color: #2d862d;
+}
+
+.error {
+  padding: 30px;
+  background-color: #ffe6e6;
+  border-left: 4px solid #ff6b6b;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.error p {
+  margin-bottom: 15px;
+  color: #d32f2f;
+}
+
+/* Стили для сортировки и фильтрации */
+.sort {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  column-gap: 40px;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+
+.sort p {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  padding: 5px 0px 5px 0px;   
+}
+
+.sort .filterPrice, .sort .filterDiscount, .sort .sorted {
+  display: flex;
+  height: 36px;
+  column-gap: 16px;
+  align-items: center;
+}
+
+.sort button {
+  width: 140px;
+  height: 36px;
+  color: black;
+  border-radius: 5px;
+  padding: 5px 10px;
+  border: 1px solid rgba(221, 221, 221, 1);
+  cursor: pointer;
+  background-color: white;
+  transition: background-color 0.3s;
+}
+
+.sort button:hover {
+  background-color: #f5f5f5;
+}
+
+.filterPrice input {
+  width: 80px;
+  color: black;
+  border-radius: 5px;
+  padding: 8px 16px;
+  border: 1px solid rgba(221, 221, 221, 1);
+  font-size: 14px;
+}
+
+.filterPrice input:focus {
+  outline: none;
+  border-color: #339933;
+}
+
+.filterDiscount input {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(221, 221, 221, 1);
+  cursor: pointer;
+}
+
+.sorted select {
+  width: 146px;
+  border-radius: 5px;
+  padding: 8px 16px;
+  border: 1px solid rgba(221, 221, 221, 1);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sorted select:focus {
+  outline: none;
+  border-color: #339933;
+}
+
+.resetFilters {
+  background-color: #339933 !important;
+  color: white !important;
+  border: 1px solid #339933 !important;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.resetFilters:hover {
+  background-color: #2d862d !important;
+}
+
+.filterResults {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  border-left: 3px solid #339933;
+}
+
+.filterResults p {
+  color: #666;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Стили для сетки продуктов (если нужно добавить) */
+.productsList {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 24%);
+  row-gap: 30px;
+  justify-content: space-between;
+}
+
+.category {
+  width: 97%;
+  margin: 0 auto;
+}
+
+/* Секция контактов */
+.contactSection {
+  margin-top: 60px;
+  padding: 60px 0;
+  background-color: #f9f9f9;
+}
+
+@media (max-width: 1200px) {
+  .productsList {
+    grid-template-columns: repeat(3, 32%);
+  }
+  
+  .sort {
+    column-gap: 30px;
+  }
+}
+
+@media (max-width: 992px) {
+  .productsList {
+    grid-template-columns: repeat(2, 48%);
+  }
+  
+  .container {
+    padding: 80px 20px;
+  }
+  
+  .pageTitle {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  
+  .sort {
+    column-gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .productsList {
+    grid-template-columns: 100%;
+  }
+  
+  .container {
+    padding: 60px 15px;
+  }
+  
+  .pageTitle {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  
+  .sort {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  
+  .sort .filterPrice,
+  .sort .filterDiscount,
+  .sort .sorted {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .sort button {
+    width: 100%;
+  }
+}

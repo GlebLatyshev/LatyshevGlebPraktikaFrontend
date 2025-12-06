@@ -1,0 +1,22 @@
+.footer {
+  background-color: #2e7d32;
+  color: white;
+  padding: 30px 0;
+  margin-top: auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footerContent {
+  text-align: center;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
