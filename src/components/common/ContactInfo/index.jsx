@@ -1,6 +1,6 @@
 import React from 'react';
 import styles from './ContactInfo.module.css';
-import mapImage from './map.png'; // Импортируем изображение карты
+
 
 const ContactInfo = () => {
   return (

@@ -10,7 +10,7 @@
   margin: 0 auto;
 }
 
-/* Cart Header - одинаковый для пустой и заполненной корзины */
+
 .cartHeader {
   display: flex;
   align-items: center;
@@ -55,7 +55,7 @@
   background-color: #f9f9f9;
 }
 
-/* Empty Cart Section */
+
 .cartSection {
   width: 100%;
   border-radius: 12px;
@@ -96,7 +96,7 @@
   background-color: #45a049;
 }
 
-/* Basket Container with Items */
+
 .basketContainer {
   width: 97%;
   margin: 0 auto;
@@ -109,7 +109,7 @@
   box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
 }
 
-/* Cart Items Section */
+
 .cartItems {
   display: flex;
   flex-direction: column;
@@ -240,7 +240,7 @@
   text-align: right;
 }
 
-/* Order Details */
+
 .orderDetails {
   width: 400px;
   padding: 30px;
@@ -288,7 +288,7 @@
   color: #000;
 }
 
-/* Feedback Form */
+
 .containerFeedback {
   width: 100%;
   margin: 0 auto;
@@ -347,7 +347,7 @@
   cursor: not-allowed;
 }
 
-/* Contact Section */
+
 .contactSection {
   margin-top: 80px;
   padding: 60px 0;
@@ -355,7 +355,7 @@
   border-top: 1px solid #eee;
 }
 
-/* Modal */
+
 .modalOverlay {
   position: fixed;
   top: 0;
@@ -419,7 +419,7 @@
   font-weight: 400;
 }
 
-/* Responsive Styles */
+
 @media (max-width: 1200px) {
   .basketContainer {
     flex-direction: column;

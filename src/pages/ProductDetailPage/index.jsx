@@ -11,7 +11,7 @@ const ProductDetailPage = () => {
   const [isAdded, setIsAdded] = useState(false);
   const [quantity, setQuantity] = useState(1);
   
-  // Используем хук корзины
+ 
   const { addItem } = useCart();
 
   useEffect(() => {
@@ -21,7 +21,7 @@ const ProductDetailPage = () => {
   }, [id]);
 
   const handleAddToCart = () => {
-    // Добавляем товар в корзину с выбранным количеством
+    
     addItem(currentProduct, quantity);
     
     setIsAdded(true);

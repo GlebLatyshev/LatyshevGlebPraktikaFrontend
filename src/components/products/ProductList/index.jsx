@@ -3,7 +3,7 @@ import ProductCard from '../ProductCard';
 import styles from './ProductList.module.css';
 
 const ProductList = ({ products, title, showSort = false }) => {
-  const [displayCount, setDisplayCount] = useState(12); // Начальное количество для отображения
+  const [displayCount, setDisplayCount] = useState(12); 
 
   const displayedProducts = products.slice(0, displayCount);
 

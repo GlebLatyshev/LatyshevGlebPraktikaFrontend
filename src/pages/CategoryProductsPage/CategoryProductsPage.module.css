@@ -6,7 +6,7 @@
   padding: 100px 30px;
 }
 
-/* Хлебные крошки */
+
 .breadcrumbs {
   margin-bottom: 20px;
   padding: 10px 0;
@@ -91,7 +91,7 @@
   color: #d32f2f;
 }
 
-/* Стили для сортировки и фильтрации */
+
 .sort {
   margin-top: 40px;
   margin-bottom: 40px;
@@ -195,7 +195,7 @@
   margin: 0;
 }
 
-/* Стили для сетки продуктов (если нужно добавить) */
+
 .productsList {
   width: 100%;
   display: grid;
@@ -209,7 +209,7 @@
   margin: 0 auto;
 }
 
-/* Секция контактов */
+
 .contactSection {
   margin-top: 60px;
   padding: 60px 0;

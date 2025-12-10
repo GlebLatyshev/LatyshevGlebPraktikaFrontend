@@ -74,10 +74,10 @@
   text-decoration: line-through;
 }
 
-/* Кнопка "Add to cart" поверх изображения, ниже центра */
+
 .productCardButton {
   position: absolute;
-  top: 88%; /* Изменено с 50% на 65% - кнопка ниже центра */
+  top: 88%; 
   left: 50%;
   transform: translate(-50%, -50%) scale(0.9);
   width: 80%;
@@ -96,25 +96,25 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
-/* Кнопка видима при наведении на карточку */
+
 .productCardButton.visible {
   opacity: 1;
   transform: translate(-50%, -50%) scale(1);
 }
 
-/* Ховер на кнопку - серая */
+
 .productCardButton.visible:hover:not(.added) {
   background-color: #282828;
 }
 
-/* Состояние после клика - белая с зеленым текстом */
+
 .productCardButton.added {
   background-color: rgb(255, 255, 255, 0.5);
   color: #000000;
   border: 2px solid #000000;
 }
 
-/* Ховер на кнопку в состоянии "Added" */
+
 .productCardButton.added:hover {
   background-color: rgb(255, 255, 255, 0.5)
 }

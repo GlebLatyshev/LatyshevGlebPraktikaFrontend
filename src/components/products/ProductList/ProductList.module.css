@@ -46,7 +46,7 @@
   color: white;
 }
 
-/* Responsive styles */
+
 @media (max-width: 768px) {
   .productList {
     padding: 20px 0;

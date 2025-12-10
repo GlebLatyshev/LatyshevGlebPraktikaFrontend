@@ -117,7 +117,7 @@
   margin: 60px auto;
 }
 
-/* Responsive Design */
+
 @media (max-width: 1600px) {
   .categoriesRow {
     grid-template-columns: repeat(2, 1fr);

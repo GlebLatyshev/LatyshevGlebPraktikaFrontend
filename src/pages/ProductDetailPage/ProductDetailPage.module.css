@@ -82,7 +82,7 @@
   border-radius: 4px;
   font-size: 14px;
   font-weight: 600;
-  margin-left: 100px; /* Увеличенный отступ */
+  margin-left: 100px; 
 }
 
 .oldPrice {
@@ -100,12 +100,12 @@
 
 
 
-/* Изменения здесь: кнопка теперь ближе к контролу количества */
+
 .addToCartRow {
   display: flex;
   align-items: center;
   margin-bottom: 30px;
-  gap: 15px; /* Уменьшили расстояние между элементами */
+  gap: 15px; 
 }
 
 .quantityContainer {
@@ -148,7 +148,7 @@
 
 .addToCartButton {
   flex: 0 0 auto;
-  padding: 12px 24px; /* Уменьшили горизонтальные отступы */
+  padding: 12px 24px; 
   background-color: #339933;
   color: white;
   border: none;
@@ -157,8 +157,8 @@
   font-weight: 600;
   cursor: pointer;
   transition: background-color 0.2s;
-  min-width: 140px; /* Немного уменьшили минимальную ширину */
-  margin-left: 0; /* Убрали лишний отступ */
+  min-width: 140px; 
+  margin-left: 0; 
 }
 
 .addToCartButton:hover {
@@ -241,19 +241,19 @@
   }
   
   .addToCartRow {
-    flex-direction: row; /* Оставляем горизонтальное расположение на мобильных */
+    flex-direction: row; 
     align-items: center;
-    gap: 10px; /* Еще меньше расстояние на мобильных */
+    gap: 10px; 
   }
   
   .addToCartButton {
     width: auto;
-    min-width: 120px; /* Уменьшили на мобильных */
+    min-width: 120px; 
     padding: 10px 16px;
   }
 }
 
-/* Дополнительный медиа-запрос для очень маленьких экранов */
+
 @media (max-width: 480px) {
   .addToCartRow {
     flex-direction: column;

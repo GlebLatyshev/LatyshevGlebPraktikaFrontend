@@ -56,7 +56,7 @@ const HomePage = () => {
           const priceB = b.discont_price || b.price;
           return priceB - priceA; // По убыванию
         })
-        .slice(0, 4); // Изменено: Берем первые 4 самых дорогих со скидкой
+        .slice(0, 4); 
       
       setProducts(discounted);
     } catch (error) {

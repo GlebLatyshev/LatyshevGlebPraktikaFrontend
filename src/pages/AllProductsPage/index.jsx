@@ -19,7 +19,7 @@ const AllProductsPage = () => {
   useEffect(() => {
     let result = [...products];
 
-    // Фильтрация по цене
+    
     if (minPrice) {
       result = result.filter(product => product.price >= parseFloat(minPrice));
     }
@@ -27,7 +27,6 @@ const AllProductsPage = () => {
       result = result.filter(product => product.price <= parseFloat(maxPrice));
     }
 
-    // Фильтрация по скидке - ключевое изменение!
     if (showDiscounted) {
       result = result.filter(product => product.discont_price > 0 && product.discont_price < product.price);
     }
@@ -44,7 +43,7 @@ const AllProductsPage = () => {
       } else if (sortOrder === 'newest') {
         return b.id - a.id;
       }
-      return 0; // default
+      return 0; 
     });
 
     setFilteredProducts(result);
